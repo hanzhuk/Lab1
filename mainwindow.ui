@@ -11,7 +11,33 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>MainWindow</string>
+   <string>计算器-张雄焜-2023414300124</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QPushButton{
+	
+	
+	background-color: rgb(254, 255, 246);
+	font-size: 16pt;
+	color : black;
+	border-radius: 2px;
+}
+
+QPushButton:hover{
+	background-color: rgb(223, 255, 219);
+	color: black;
+}
+
+QPushButton::pressed{
+	background-color: black;
+	color: rgb(156, 253, 255);
+}
+
+QLineEdit{
+	font-size: 36pt;
+}
+
+</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QGridLayout" name="gridLayout_2">
@@ -96,6 +122,9 @@
           <horstretch>0</horstretch>
           <verstretch>0</verstretch>
          </sizepolicy>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
         </property>
         <property name="text">
          <string>7</string>
