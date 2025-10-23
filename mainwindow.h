@@ -27,6 +27,9 @@ public:
     QStack<QString> operands;
     QStack<QString> opcodes;
     QMap<int,QPushButton*> digitBTNs;
+    QMap<int, QPushButton*> opBTNs;
+
+
 
     QString calculation(bool *ok = NULL);
 
@@ -45,6 +48,8 @@ private slots:
     void on_btnEqual_clicked();
 
     virtual void keyPressEvent(QKeyEvent *event);
+
+    void on_btnClearAll_clicked();
 
 private:
     Ui::MainWindow *ui;
